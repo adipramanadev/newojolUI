@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
-import 'package:newojol/model/service.dart';
 import 'package:newojol/views/layanan.dart';
 
 /// Shell dengan BottomNavigationBar
